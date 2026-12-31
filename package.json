@@ -1,0 +1,21 @@
+{
+  "name": "com.itkamianets.3d-unity-people",
+  "version": "0.1.0",
+  "displayName": "Unity People",
+  "description": "People of a simulator made of simple soft shapes: they walk along points and up stairs, sit, work, carry and breathe, in many looks from one prefab.",
+  "unity": "6000.7",
+  "dependencies": {
+    "com.itkamianets.3d-unity-graybox": "0.2.0",
+    "com.itkamianets.3d-unity-street": "0.1.0"
+  },
+  "keywords": [
+    "people",
+    "crowd",
+    "characters",
+    "simulator",
+    "engine"
+  ],
+  "author": {
+    "name": "IT Kamianets"
+  }
+}

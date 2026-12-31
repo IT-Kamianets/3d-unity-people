@@ -1,0 +1,19 @@
+{
+  "name": "ITKamianets.Engine.People.Editor",
+  "rootNamespace": "ITKamianets.Engine.People.EditorTools",
+  "references": [
+    "ITKamianets.Engine.People",
+    "ITKamianets.Engine.Street.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
